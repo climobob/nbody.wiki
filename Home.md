@@ -8,9 +8,7 @@ My offhand answer is/was not, to be honest, very solid. It can't be because I ha
 * Newton's law of gravitation $F = Gm_1m_2/r^2$
 * Newton's law of motion $F (vector) = m_1 * a (vector)$ 
 * Newton's law that for every action there is an equal and opposite reaction. <br>
+
 Yes, the 300+ year old science of Newton is still quite relevant. And it's relevant even though (you'll see if you pursue his biography) he was a really ... not-nice person.
 
-
-
-
-
+[[experiments]]
