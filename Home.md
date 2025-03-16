@@ -4,7 +4,11 @@ At hand, and most simply, consider having N (some number, we don't know or care 
 
 This repository was prompted by questions from Ms. Sara Plowman's high school classes. In particular, questions about what earth's climate might be like if we had multiple moons much like the one we do have, instead of the (only) one that we do have.
 
-My offhand answer is/was not, to be honest, very solid. It can't be because I haven't seen it considered in the scientific literature before. On the other hand, elementary physics can give us some starts towards answers. In this case, to apply Newton's law of gravitation (F = Gm_1m_2/r^2), Newton's law of motion (F (vector) = m_1 * a (vector)), and Newton's law that for every action there is an equal and opposite reaction. Yes, the 300+ year old science of Newton is still quite relevant. And it's relevant even though (you'll see if you pursue his biography) he was a really ... not-nice person.
+My offhand answer is/was not, to be honest, very solid. It can't be because I haven't seen it considered in the scientific literature before. On the other hand, elementary physics can give us some starts towards answers. In this case, to apply 
+* Newton's law of gravitation $F = Gm_1m_2/r^2$
+* Newton's law of motion $F (vector) = m_1 * a (vector)$ 
+* Newton's law that for every action there is an equal and opposite reaction. <br>
+Yes, the 300+ year old science of Newton is still quite relevant. And it's relevant even though (you'll see if you pursue his biography) he was a really ... not-nice person.
 
 
 
