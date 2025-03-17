@@ -12,3 +12,5 @@ My offhand answer is/was not, to be honest, very solid. It can't be because I ha
 Yes, the 300+ year old science of Newton is still quite relevant. And it's relevant even though (you'll see if you pursue his biography) he was a really ... not-nice person.
 
 [[experiments]]
+
+[[solution method]]
