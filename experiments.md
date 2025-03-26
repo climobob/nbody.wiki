@@ -36,7 +36,23 @@ Seed Run Time  Notes<br/>
 28   25 min <br/>
 29    9 min <br/>
 30    7 min <br/>
-31  2 moons enter ~17 hour orbit around each other, with very close periastron <br/>
-32 <br/>
+31  5937 min  2 moons enter ~17 hour orbit around each other, with very close periastron <br/>
+32 9 min<br/>
+33 7 min<br/>
+34 6 min<br/>
+35 51 min<br/>
+36 28 min<br/>
+37 9 min<br/>
+38 18 min<br/>
+
+
+
+
+
+
+
+
+
+
 
 
