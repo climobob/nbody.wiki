@@ -44,7 +44,12 @@ Seed Run Time  Notes<br/>
 36 28 min<br/>
 37 9 min<br/>
 38 18 min<br/>
-
+39 16 <br/>
+40 11 <br/>
+41 9 <br/>
+42 14 <br/>
+43 39 <br/>
+44 17<br/>
 
 
 
